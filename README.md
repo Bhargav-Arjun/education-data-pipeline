@@ -1,6 +1,7 @@
+This work was done earlier during my startup attempt and uploaded to GitHub later for documentation.
+
 ## Dataset note
 The full 1.5M record dataset is not included in this repo because of size and source restrictions on question papers. A small sample is provided in `data/sample.jsonl` to show the schema and format used.
-
 
 # Education Domain Data Pipeline
 A data pipeline built during my startup work on an education domain model. The goal was to collect question-answer data, clean and label it, and fine-tune a small open-source model for exam-style questions.
